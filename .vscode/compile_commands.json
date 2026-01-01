@@ -1,0 +1,6 @@
+[
+{
+  "directory": "/home/ubuntu/OshinoShinobu/ARW_to_Fujifilm_F‑Log_LUT_Renderer",
+  "arguments": ["/usr/bin/g++", "-c", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-O3", "-std=c++17", "-Isrc", "-DLIBRAW_NODLL", "-I", "/home/ubuntu/.xmake/packages/l/libraw/0.21.4/8ea791b9fad54806af0ce4888df55ae7/include", "-DNDEBUG", "-o", "build/.objs/ARW_to_Fujifilm_F‑Log_LUT_Renderer/linux/x86_64/release/src/main.cpp.o", "src/main.cpp"],
+  "file": "src/main.cpp"
+}]
